@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "dgSpecHash": "ig3MxsouSOY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sense\\Desktop\\ifcTogltf\\MyAttempt\\IfcToGLTFConverter\\IfcToGLTFConverter\\IfcToGLTFConverter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.database.managedesent\\2.0.3\\microsoft.database.managedesent.2.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.3\\microsoft.extensions.configuration.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.3\\microsoft.extensions.configuration.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.configuration.binder\\10.0.3\\microsoft.extensions.configuration.binder.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.3\\microsoft.extensions.dependencyinjection.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.3\\microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.logging\\10.0.3\\microsoft.extensions.logging.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.3\\microsoft.extensions.logging.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.logging.configuration\\10.0.3\\microsoft.extensions.logging.configuration.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.logging.console\\10.0.3\\microsoft.extensions.logging.console.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.options\\10.0.3\\microsoft.extensions.options.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\10.0.3\\microsoft.extensions.options.configurationextensions.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.3\\microsoft.extensions.primitives.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\oneof\\3.0.271\\oneof.3.0.271.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\sharpgltf.core\\1.0.6\\sharpgltf.core.1.0.6.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\sharpgltf.ext.3dtiles\\1.0.6\\sharpgltf.ext.3dtiles.1.0.6.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\sharpgltf.runtime\\1.0.6\\sharpgltf.runtime.1.0.6.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\sharpgltf.toolkit\\1.0.6\\sharpgltf.toolkit.1.0.6.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.1\\system.configuration.configurationmanager.10.0.1.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.3\\system.diagnostics.diagnosticsource.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.1\\system.diagnostics.eventlog.10.0.1.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.io.pipelines\\10.0.3\\system.io.pipelines.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.1\\system.security.cryptography.protecteddata.10.0.1.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.text.encodings.web\\10.0.3\\system.text.encodings.web.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\system.text.json\\10.0.3\\system.text.json.10.0.3.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.common\\6.0.563\\xbim.common.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.essentials\\6.0.563\\xbim.essentials.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.geometry\\5.1.820\\xbim.geometry.5.1.820.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.geometry.engine.interop\\5.1.820\\xbim.geometry.engine.interop.5.1.820.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.ifc\\6.0.563\\xbim.ifc.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.ifc2x3\\6.0.563\\xbim.ifc2x3.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.ifc4\\6.0.563\\xbim.ifc4.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.ifc4x3\\6.0.563\\xbim.ifc4x3.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.io.esent\\6.0.563\\xbim.io.esent.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.io.memorymodel\\6.0.563\\xbim.io.memorymodel.6.0.563.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.modelgeometry.scene\\5.1.820\\xbim.modelgeometry.scene.5.1.820.nupkg.sha512",
+    "C:\\Users\\sense\\.nuget\\packages\\xbim.tessellator\\6.0.489\\xbim.tessellator.6.0.489.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Xbim.Geometry.Engine.Interop 5.1.820' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\sense\\Desktop\\ifcTogltf\\MyAttempt\\IfcToGLTFConverter\\IfcToGLTFConverter\\IfcToGLTFConverter.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\sense\\Desktop\\ifcTogltf\\MyAttempt\\IfcToGLTFConverter\\IfcToGLTFConverter\\IfcToGLTFConverter.csproj",
+      "libraryId": "Xbim.Geometry.Engine.Interop",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Xbim.ModelGeometry.Scene 5.1.820' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\sense\\Desktop\\ifcTogltf\\MyAttempt\\IfcToGLTFConverter\\IfcToGLTFConverter\\IfcToGLTFConverter.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\sense\\Desktop\\ifcTogltf\\MyAttempt\\IfcToGLTFConverter\\IfcToGLTFConverter\\IfcToGLTFConverter.csproj",
+      "libraryId": "Xbim.ModelGeometry.Scene",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
